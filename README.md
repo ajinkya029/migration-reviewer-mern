@@ -176,7 +176,7 @@ migration-reviewer-mern/
 ### 1. Clone or unzip the project
 
 ```bash
-git clone <your-repo-url> migration-reviewer
+git clone https://github.com/ajinkya029/migration-reviewer-mern.git
 cd migration-reviewer-mern
 ```
 
